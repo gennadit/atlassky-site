@@ -302,8 +302,17 @@
    TRACKING: Pixel-IDs eintragen. Ist mindestens eine gesetzt,
    erscheint automatisch der Cookie-Banner; Pixel laden erst nach "Accept".
    ============================================================ */
+// Vorerst: Bewerbung per E-Mail. Später einfach durch den Formular-Link ersetzen.
+const APPLY_MAIL = 'mailto:build@atlassky.com'
+  + '?subject=' + encodeURIComponent('Application – atlassky')
+  + '&body=' + encodeURIComponent(
+      'Name:\nAge:\nWhere you live:\n\n'
+    + 'What have you built so far? (links welcome)\n\n\n'
+    + 'What do you want to build next?\n\n\n'
+    + 'How many hours a week can you put in?\n');
+
 window.ATLAS = {
-  APPLY_URL: '',
+  APPLY_URL: APPLY_MAIL,
   TRACKING: { metaPixelId: '', tiktokPixelId: '' }
 };
 
